@@ -53,6 +53,7 @@ A Christmas theme for LastWave Desktop. Santa red, evergreen, candy-cane white, 
 
 ## Notes
 
+- Tested on Windows 11 and on Linux (Ubuntu in WSL) with LastWave 3.1.0. On Linux, the app opened with WinterWave enabled and showed the Home page with the hero, countdown, gift card, clock and player bar.
 - The theme needs LastWave 3.0.0 or newer (theme API 1).
 - The theme script makes no external network requests. Fonts load from Google Fonts through `@import` in `theme.css` and fall back to system fonts when offline.
 - Preferences are stored with `LastWave.storage(pluginId)` under the key `prefs`.
