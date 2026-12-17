@@ -1,0 +1,64 @@
+{
+  "id": "winterwave",
+  "name": "WinterWave",
+  "type": "theme",
+  "version": "2.1.0",
+  "apiVersion": 1,
+  "minAppVersion": "3.0.0",
+  "author": {
+    "name": "pinakiroy695-boop",
+    "github": "pinakiroy695-boop"
+  },
+  "description": "A full Christmas wonderland for LastWave. Saturated Santa red, evergreen, candy-cane white, cream and champagne gold over a hand-built storybook Christmas village, with fairy lights, falling snow, a decorated music tree, a snow globe, a Christmas countdown, a gift box and a glowing Christmas Eve clock on Home. Five storybook scenes (Santa's Village, The Workshop, Candy Cane Lane, Reindeer Hill, Frozen Lake) and the light Snowlight variant cover every screen with festive cards, a candy-cane playback bar and Santa's Workshop at /app/winterwave. Evergreen Night (dark) and Snowlight (light) keep album art in its own colours, and a matching WinterWave mini player follows the theme.",
+  "tags": [
+    "christmas",
+    "winter",
+    "holiday",
+    "festive",
+    "colorful",
+    "snow",
+    "evergreen",
+    "red",
+    "gold",
+    "dark",
+    "light",
+    "custom-ui",
+    "visualizer",
+    "icon-pack",
+    "mini-player"
+  ],
+  "previews": [
+    "previews/home.png",
+    "previews/deck.png",
+    "previews/stats.png"
+  ],
+  "swatch": [
+    "#C8202F",
+    "#14532D",
+    "#F8C24A",
+    "#0E1F44"
+  ],
+  "variants": [
+    {
+      "id": "evergreen",
+      "name": "Evergreen Night (Dark)",
+      "swatch": [
+        "#0E1F44",
+        "#14532D",
+        "#C8202F"
+      ]
+    },
+    {
+      "id": "daylight",
+      "name": "Snowlight (Light)",
+      "swatch": [
+        "#FFF6E4",
+        "#C8202F",
+        "#14532D"
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-17",
+  "entry": "theme.css",
+  "script": "theme.js"
+}
