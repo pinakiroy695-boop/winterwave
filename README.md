@@ -3,7 +3,7 @@
 A Christmas theme for LastWave Desktop. Santa red, evergreen, candy-cane white, warm cream and champagne gold sit over hand-built storybook Christmas scenes, with fairy lights, falling snow, a decorated music tree, a snow globe, a countdown, a gift box and a glowing Christmas Eve clock.
 
 - Type: theme (CSS + script)
-- Version: 2.1.0
+- Version: 2.1.1
 - API version: 1
 - Minimum app version: LastWave 3.0.0
 - Variants: Evergreen Night (dark, default) and Snowlight (light)

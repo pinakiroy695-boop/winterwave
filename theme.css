@@ -3247,7 +3247,7 @@ select.lw-text-field:focus {
   padding-top: 8px !important;
   padding-bottom: 4px !important;
   box-sizing: border-box !important;
-  overflow: hidden !important;
+  overflow: visible !important;
 }
 [data-lw="player-bar"]::before {
   height: 4px !important;
@@ -4154,3 +4154,93 @@ body.ww-mini-custom [data-lw="mini-player"] > * {
 }
 .ww-btn-ico svg { display: block; width: 18px; height: 18px; }
 
+
+
+/* ============================================================================
+   25. TOOLTIPS + FLYOUT MENUS — cream cards with dark ink
+   ========================================================================== */
+
+.lw-tooltip {
+  background: linear-gradient(180deg, #fffdf8, #fff4e2) !important;
+  color: #2b1b16 !important;
+  border: 1.5px solid #f3dfbe !important;
+  border-radius: 10px !important;
+  box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.55) !important;
+  font-family: var(--ww-body) !important;
+  font-weight: 700 !important;
+}
+
+.lw-popover,
+.lw-flyout-surface {
+  background: linear-gradient(180deg, #fffdf8, #fff4e2) !important;
+  color: #2b1b16 !important;
+  border: 2px solid #f3dfbe !important;
+  border-radius: 16px !important;
+  box-shadow: var(--ww-shadow-flyout) !important;
+  --lw-text-primary: #2b1b16 !important;
+  --lw-text-secondary: #6a4634 !important;
+  --lw-text-tertiary: #855843 !important;
+  --lw-accent: #c81e33 !important;
+  --lw-accent-ink: #b3122b !important;
+  --lw-on-accent: #fff6e4 !important;
+  --lw-surface: #fffdf8 !important;
+  --lw-surface-raised: #ffffff !important;
+  --lw-surface-overlay: #fff1dc !important;
+  --lw-wash-hover: rgba(230, 57, 70, 0.09) !important;
+  --lw-outline: rgba(179, 18, 43, 0.3) !important;
+  --lw-divider: rgba(120, 70, 40, 0.2) !important;
+}
+
+.lw-flyout-surface.lw-has-cascade {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.lw-flyout-surface.lw-has-cascade::before {
+  background: linear-gradient(180deg, #fffdf8, #fff4e2) !important;
+  border: 2px solid #f3dfbe !important;
+  border-radius: 16px !important;
+  box-shadow: var(--ww-shadow-flyout) !important;
+}
+
+.lw-popover .lw-menu-row,
+.lw-flyout-surface .lw-menu-row {
+  color: #2b1b16 !important;
+}
+
+.lw-popover .lw-menu-hint,
+.lw-flyout-surface .lw-menu-hint {
+  color: #9a7560 !important;
+}
+
+.lw-popover .lw-menu-sep,
+.lw-flyout-surface .lw-menu-sep {
+  background: #f1ddba !important;
+}
+
+[data-lw="player-bar"] .dock-seek-tooltip {
+  background: linear-gradient(180deg, #fffdf8, #fff4e2) !important;
+  color: #2b1b16 !important;
+  border: 1.5px solid #f3dfbe !important;
+  box-shadow: 0 8px 18px -10px rgba(0, 0, 0, 0.55) !important;
+}
+
+/* Dock popovers live inside .dock-right, where the dock rule above paints
+   buttons cream. Put dark ink back on every menu row and control inside them. */
+[data-lw="player-bar"] .dock-right .lw-popover button:not(.dock-glyph),
+[data-lw="player-bar"] .dock-right .lw-flyout-surface button:not(.dock-glyph),
+[data-lw="player-bar"] .dock-right .lw-popover .lw-menu-row,
+[data-lw="player-bar"] .dock-right .lw-flyout-surface .lw-menu-row {
+  color: #2b1b16 !important;
+}
+[data-lw="player-bar"] .dock-right .lw-popover .lw-menu-row:hover,
+[data-lw="player-bar"] .dock-right .lw-flyout-surface .lw-menu-row:hover,
+[data-lw="player-bar"] .dock-right .lw-popover .lw-menu-row[data-highlighted="true"],
+[data-lw="player-bar"] .dock-right .lw-flyout-surface .lw-menu-row[data-highlighted="true"] {
+  color: #b3122b !important;
+}
+[data-lw="player-bar"] .dock-right .lw-popover .lw-menu-hint,
+[data-lw="player-bar"] .dock-right .lw-flyout-surface .lw-menu-hint {
+  color: #9a7560 !important;
+}
